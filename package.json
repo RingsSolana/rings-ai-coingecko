@@ -1,0 +1,20 @@
+{
+  "name": "rings-ai-coingecko",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Rings AI's CoinGecko features: sourced due-diligence memos on Solana coins and a CoinGecko price check on AI swaps.",
+  "type": "module",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "memo": "tsx demo/memo.ts",
+    "check": "tsx demo/check.ts",
+    "agent": "tsx demo/agent.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
