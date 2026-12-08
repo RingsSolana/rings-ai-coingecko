@@ -45,9 +45,25 @@ and stale or wrong prices. The check gives up after 2.5 s, so it never holds up 
 
 ## Screenshots
 
-| Memo card (`npm run memo -- BONK` plus the model's words) | Rings AI on dex.rings.run |
-|---|---|
-| ![BONK memo](docs/memo-bonk.png) | (coming) |
+Rings AI on [dex.rings.run](https://dex.rings.run), asked "due diligence on BONK". One memo, top to bottom; click a
+picture to see it full size.
+
+<table>
+  <tr>
+    <td valign="top"><img src="docs/live-1.png" width="240" alt="The question, what Rings AI read from CoinGecko, and the memo's risk level"></td>
+    <td valign="top"><img src="docs/live-2.png" width="240" alt="Overview and market"></td>
+    <td valign="top"><img src="docs/live-3.png" width="240" alt="Market and pools"></td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/live-4.png" width="240" alt="Holders"></td>
+    <td valign="top"><img src="docs/live-5.png" width="240" alt="Risk signals and GeckoTerminal trust score"></td>
+    <td valign="top"><img src="docs/live-6.png" width="240" alt="Risk list, sources and follow-up buttons"></td>
+  </tr>
+</table>
+
+The same kind of card rendered by this repo, with the model's words (`npm run agent` saves it in `out/`):
+
+<img src="docs/memo-bonk.png" width="300" alt="BONK memo card rendered by this repo">
 
 ## Running it
 
